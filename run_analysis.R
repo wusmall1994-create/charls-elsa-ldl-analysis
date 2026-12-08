@@ -12,3 +12,4 @@ for (script in c("followup_sensitivity", "threshold_analysis", "measurement_audi
   source(paste0("charls_elsa_", script, ".R"))
 }
 cat("Trajectory plot:", file.path(tempdir(), "CHARLS_ELSA_LDL_trajectories.png"), "\n")
+source("charls_residence.R")
